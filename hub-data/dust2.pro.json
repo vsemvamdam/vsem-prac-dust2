@@ -1,0 +1,1686 @@
+[
+ {
+  "id": "pro_dust2_69",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Long Doors · CT 5",
+  "nameEn": "Long Doors · CT 5",
+  "pos": {
+   "x": 351.39212,
+   "y": 2352.942383,
+   "z": -120.474915
+  },
+  "ang": {
+   "pitch": -17.423981,
+   "yaw": -130.928192
+  },
+  "dest": {
+   "x": 605.9078369140625,
+   "y": 730.9623413085938,
+   "z": 2.937323570251465
+  },
+  "releasePoint": {
+   "x": 1004.94,
+   "y": 2291.32,
+   "z": 57.26
+  },
+  "destination": "Long Doors",
+  "sourcePad": "ct1",
+  "source": {
+   "player": "L0REM",
+   "round": 10,
+   "event": "",
+   "url": "https://setpos.gg/dust2/long-doors/ct1"
+  },
+  "timeline": [
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "a"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "a",
+     "s"
+    ],
+    "ms": 557
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 2815
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "a",
+     "s",
+     "jump"
+    ],
+    "ms": 2830
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "a",
+     "jump"
+    ],
+    "ms": 2859
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "a"
+    ],
+    "ms": 2945
+   }
+  ],
+  "technique": "Running jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "left",
+   "moveMs": 2830,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "b14fb5acb1b3a65afc999cb5527b6ae149c3351fe75dd32e08c274a860d3f5c2",
+  "sourceDifficulty": "complex",
+  "runPath": [
+   {
+    "x": 402.69,
+    "y": 2308.36
+   },
+   {
+    "x": 472.41,
+    "y": 2250.45
+   },
+   {
+    "x": 575.87,
+    "y": 2237.32
+   },
+   {
+    "x": 682.9,
+    "y": 2242.97
+   },
+   {
+    "x": 759.28,
+    "y": 2248.18
+   },
+   {
+    "x": 866.21,
+    "y": 2255.62
+   },
+   {
+    "x": 957.87,
+    "y": 2261.99
+   }
+  ]
+ },
+ {
+  "id": "pro_dust2_5",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Long Doors · CT 4",
+  "nameEn": "Long Doors · CT 4",
+  "pos": {
+   "x": 334.368744,
+   "y": 2433.733643,
+   "z": -120.362549
+  },
+  "ang": {
+   "pitch": -17.404053,
+   "yaw": -132.128448
+  },
+  "dest": {
+   "x": 608.7141723632812,
+   "y": 722.3163452148438,
+   "z": 3.1064298152923584
+  },
+  "releasePoint": {
+   "x": 1053.84,
+   "y": 2255.14,
+   "z": 52.23
+  },
+  "destination": "Long Doors",
+  "sourcePad": "ct2",
+  "source": {
+   "player": "L0REM",
+   "round": 12,
+   "event": "",
+   "url": "https://setpos.gg/dust2/long-doors/ct2"
+  },
+  "timeline": [
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "a"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "a",
+     "s"
+    ],
+    "ms": 1204
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "a",
+     "s",
+     "jump"
+    ],
+    "ms": 3441
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 3497
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "a",
+     "jump"
+    ],
+    "ms": 3575
+   }
+  ],
+  "technique": "Running jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "left",
+   "moveMs": 3441,
+   "jumpLeadMs": 56
+  },
+  "recipeHash": "44ec77f6a3df7a801a146015e2cdfca560255dba3cd690fd0e9f62ef837578d3",
+  "sourceDifficulty": "complex",
+  "runPath": [
+   {
+    "x": 384.57,
+    "y": 2387.92
+   },
+   {
+    "x": 474.64,
+    "y": 2305.74
+   },
+   {
+    "x": 514.64,
+    "y": 2242.95
+   },
+   {
+    "x": 614.95,
+    "y": 2236.02
+   },
+   {
+    "x": 706.77,
+    "y": 2239.22
+   },
+   {
+    "x": 813.85,
+    "y": 2244.0
+   },
+   {
+    "x": 936.22,
+    "y": 2249.57
+   }
+  ]
+ },
+ {
+  "id": "pro_dust2_6",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Long Doors · CT 3",
+  "nameEn": "Long Doors · CT 3",
+  "pos": {
+   "x": 258.159393,
+   "y": 2480.553711,
+   "z": -121.07666
+  },
+  "ang": {
+   "pitch": -17.374542,
+   "yaw": -131.741516
+  },
+  "dest": {
+   "x": 588.4832153320312,
+   "y": 727.398193359375,
+   "z": 3.0332188606262207
+  },
+  "releasePoint": {
+   "x": 1045.154296875,
+   "y": 2253.54150390625,
+   "z": 47.25
+  },
+  "destination": "Long Doors",
+  "sourcePad": "ct3",
+  "source": {
+   "player": "L0REM",
+   "round": 11,
+   "event": "",
+   "url": "https://setpos.gg/dust2/long-doors/ct3"
+  },
+  "timeline": [
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "a"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "a",
+     "s"
+    ],
+    "ms": 1546
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "a",
+     "s",
+     "jump"
+    ],
+    "ms": 3632
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 3650
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "a",
+     "jump"
+    ],
+    "ms": 3705
+   }
+  ],
+  "technique": "Running jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "left",
+   "moveMs": 3632,
+   "jumpLeadMs": 18
+  },
+  "recipeHash": "f0e77e51185f6d480106f5465e9f1de998cacde2542ba217f4cc4fb72d45024b",
+  "sourceDifficulty": "complex",
+  "runPath": [
+   {
+    "x": 315.67,
+    "y": 2429.33
+   },
+   {
+    "x": 406.98,
+    "y": 2348.01
+   },
+   {
+    "x": 487.02,
+    "y": 2276.72
+   },
+   {
+    "x": 594.03,
+    "y": 2232.0
+   },
+   {
+    "x": 701.16,
+    "y": 2234.22
+   },
+   {
+    "x": 808.19,
+    "y": 2240.02
+   },
+   {
+    "x": 930.49,
+    "y": 2247.0
+   }
+  ]
+ },
+ {
+  "id": "pro_dust2_7",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Long Doors · CT spawn 4",
+  "nameEn": "Long Doors · CT spawn 4",
+  "pos": {
+   "x": 182.249908,
+   "y": 2439.011719,
+   "z": -120.96875
+  },
+  "ang": {
+   "pitch": -21.758087,
+   "yaw": -98.976517
+  },
+  "dest": {
+   "x": 687.9638671875,
+   "y": 695.6995849609375,
+   "z": 2.5159823894500732
+  },
+  "releasePoint": {
+   "x": 1004.9384155273438,
+   "y": 2379.935791015625,
+   "z": 65.125
+  },
+  "destination": "Long Doors",
+  "sourcePad": "ct4",
+  "source": {
+   "player": "XANTARES",
+   "round": 15,
+   "event": "BLAST Open Porto 2026",
+   "url": "https://setpos.gg/dust2/long-doors/ct4"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "a",
+     "s",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "s",
+     "jump"
+    ],
+    "ms": 57
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 65
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 67
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 93
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "back",
+   "moveMs": 0,
+   "jumpLeadMs": 67
+  },
+  "recipeHash": "24d349665842c4afc95de9e3f2cd4b05508547ca2989e53249791e92fd1d9033",
+  "sourceDifficulty": "complex",
+  "runPath": [
+   {
+    "x": 235.4,
+    "y": 2365.92
+   },
+   {
+    "x": 342.15,
+    "y": 2291.1
+   },
+   {
+    "x": 469.9,
+    "y": 2247.61
+   },
+   {
+    "x": 605.33,
+    "y": 2224.55
+   },
+   {
+    "x": 707.48,
+    "y": 2239.8
+   },
+   {
+    "x": 834.13,
+    "y": 2285.44
+   },
+   {
+    "x": 947.65,
+    "y": 2363.52
+   }
+  ]
+ },
+ {
+  "id": "pro_dust2_109",
+  "side": "CT",
+  "type": "smoke",
+  "name": "Long Doors · CT spawn 5",
+  "nameEn": "Long Doors · CT spawn 5",
+  "pos": {
+   "x": 160.122742,
+   "y": 2369.67627,
+   "z": -119.918701
+  },
+  "ang": {
+   "pitch": -21.485138,
+   "yaw": -99.017372
+  },
+  "dest": {
+   "x": 686.7953491210938,
+   "y": 698.3521118164062,
+   "z": 2.520674228668213
+  },
+  "releasePoint": {
+   "x": 1004.9647827148438,
+   "y": 2379.938720703125,
+   "z": 72.75
+  },
+  "destination": "Long Doors",
+  "sourcePad": "ct5",
+  "source": {
+   "player": "PKL",
+   "round": 5,
+   "event": "Circuit X Curitiba Season 3",
+   "url": "https://setpos.gg/dust2/long-doors/ct5"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 3
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 135
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "980ba81e74f083fdb7c62918cd12f05409a51529cef276bda3e4ac1a0fad2ea2",
+  "sourceDifficulty": "complex",
+  "runPath": [
+   {
+    "x": 211.14,
+    "y": 2361.58
+   },
+   {
+    "x": 330.7,
+    "y": 2311.69
+   },
+   {
+    "x": 466.96,
+    "y": 2253.53
+   },
+   {
+    "x": 600.11,
+    "y": 2246.87
+   },
+   {
+    "x": 716.2,
+    "y": 2272.36
+   },
+   {
+    "x": 852.56,
+    "y": 2321.6
+   },
+   {
+    "x": 965.55,
+    "y": 2379.94
+   }
+  ]
+ },
+ {
+  "id": "pro_dust2_113",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid Doors · T spawn 1",
+  "nameEn": "Mid Doors · T spawn 1",
+  "pos": {
+   "x": -1181.0,
+   "y": -754.0,
+   "z": 120.181252
+  },
+  "ang": {
+   "pitch": -32.958649,
+   "yaw": 69.588776
+  },
+  "dest": {
+   "x": -398.8525390625,
+   "y": 1621.4332275390625,
+   "z": -124.99043273925781
+  },
+  "releasePoint": {
+   "x": -1181.0,
+   "y": -754.0,
+   "z": 153.703125
+  },
+  "destination": "Mid Doors",
+  "sourcePad": "t1",
+  "source": {
+   "player": "Kaide",
+   "round": 12,
+   "event": "WINLINE MPKBK CIS LAN Season 7",
+   "url": "https://setpos.gg/dust2/mid-doors/t1"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 38
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 135
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 38
+  },
+  "recipeHash": "00e6ba6b97af7004c8a5925f522fcfd51b8de82a4c9e04607d8d244fc7f82fa2",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_77",
+  "side": "T",
+  "type": "smoke",
+  "name": "Long Corner · T spawn 11",
+  "nameEn": "Long Corner · T spawn 11",
+  "pos": {
+   "x": -533.0,
+   "y": -754.0,
+   "z": 113.848976
+  },
+  "ang": {
+   "pitch": -19.964905,
+   "yaw": 49.836044
+  },
+  "dest": {
+   "x": 1190.5513916015625,
+   "y": 1139.91162109375,
+   "z": 1.7218538522720337
+  },
+  "releasePoint": {
+   "x": -530.4476928710938,
+   "y": -750.9780883789062,
+   "z": 144.8125
+  },
+  "destination": "Long Corner",
+  "sourcePad": "t11",
+  "source": {
+   "player": "Maggent",
+   "round": 15,
+   "event": "ROG JOURNEY Autumn 2026",
+   "url": "https://setpos.gg/dust2/long-corner/t11"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 29
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 36
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 42
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 29
+  },
+  "recipeHash": "28e8eaccd9d88f48298514dea7e297f77420a7190525b4c6fd71bd408dd870ca",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_140",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid Doors · T spawn 11",
+  "nameEn": "Mid Doors · T spawn 11",
+  "pos": {
+   "x": -533.0,
+   "y": -754.0,
+   "z": 113.848976
+  },
+  "ang": {
+   "pitch": -10.495026,
+   "yaw": 89.374451
+  },
+  "dest": {
+   "x": -451.55621337890625,
+   "y": 1643.9927978515625,
+   "z": -124.11260223388672
+  },
+  "releasePoint": {
+   "x": -418.393798828125,
+   "y": -748.7977294921875,
+   "z": 143.828125
+  },
+  "destination": "Mid Doors",
+  "sourcePad": "t11",
+  "source": {
+   "player": "nicoodoz",
+   "round": 15,
+   "event": "Stake Pulse Beat II",
+   "url": "https://setpos.gg/dust2/mid-doors/t11"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 55
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 71
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "66afee21650de77dd0e00d3d9f2594534c498094f4ff71eb5f961e8e5c306cc1",
+  "sourceDifficulty": "complex",
+  "runPath": [
+   {
+    "x": -516.21,
+    "y": -754.18
+   },
+   {
+    "x": -479.33,
+    "y": -754.59
+   },
+   {
+    "x": -437.83,
+    "y": -755.04
+   },
+   {
+    "x": -421.27,
+    "y": -755.22
+   },
+   {
+    "x": -417.95,
+    "y": -755.26
+   },
+   {
+    "x": -418.46,
+    "y": -755.25
+   },
+   {
+    "x": -418.44,
+    "y": -753.01
+   }
+  ]
+ },
+ {
+  "id": "pro_dust2_2",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid Doors · T spawn 12",
+  "nameEn": "Mid Doors · T spawn 12",
+  "pos": {
+   "x": -493.0,
+   "y": -808.0,
+   "z": 108.56337
+  },
+  "ang": {
+   "pitch": -11.840515,
+   "yaw": 87.660248
+  },
+  "dest": {
+   "x": -450.1204528808594,
+   "y": 1647.1077880859375,
+   "z": -124.01360321044922
+  },
+  "releasePoint": {
+   "x": -492.8514404296875,
+   "y": -804.3037719726562,
+   "z": 139.921875
+  },
+  "destination": "Mid Doors",
+  "sourcePad": "t12",
+  "source": {
+   "player": "z4KR",
+   "round": 22,
+   "event": "BLAST Open Porto 2026",
+   "url": "https://setpos.gg/dust2/mid-doors/t12"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 11
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 67
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 88
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 11
+  },
+  "recipeHash": "5b1c5fe8ae03a54f229dc96431a2f0c4b449094869558dcf88e96eb1b317f108",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_64",
+  "side": "T",
+  "type": "smoke",
+  "name": "Long Corner · T spawn 12",
+  "nameEn": "Long Corner · T spawn 12",
+  "pos": {
+   "x": -493.0,
+   "y": -808.0,
+   "z": 108.563377
+  },
+  "ang": {
+   "pitch": -24.53006,
+   "yaw": 50.004272
+  },
+  "dest": {
+   "x": 1176.694580078125,
+   "y": 1193.566650390625,
+   "z": 2.2819550037384033
+  },
+  "releasePoint": {
+   "x": -490.3603515625,
+   "y": -804.85107421875,
+   "z": 143.578125
+  },
+  "destination": "Long Corner",
+  "sourcePad": "t12",
+  "source": {
+   "player": "KusMe",
+   "round": 11,
+   "event": "WINLINE MPKBK CIS LAN Season 7",
+   "url": "https://setpos.gg/dust2/long-corner/t12"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 5
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 47
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 138
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 158
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 47
+  },
+  "recipeHash": "200b211675a8e04503cfefb6df6d16f94d276ac3624870c3010bfad61c1dc539",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_65",
+  "side": "T",
+  "type": "smoke",
+  "name": "Long Corner · T spawn 13",
+  "nameEn": "Long Corner · T spawn 13",
+  "pos": {
+   "x": -428.0,
+   "y": -843.0,
+   "z": 95.29628
+  },
+  "ang": {
+   "pitch": -24.255066,
+   "yaw": 52.42984
+  },
+  "dest": {
+   "x": 1204.71875,
+   "y": 1149.4693603515625,
+   "z": 1.8362230062484741
+  },
+  "releasePoint": {
+   "x": -425.09295654296875,
+   "y": -839.2236938476562,
+   "z": 134.296875
+  },
+  "destination": "Long Corner",
+  "sourcePad": "t13",
+  "source": {
+   "player": "HeCkBNk",
+   "round": 5,
+   "event": "WINLINE MPKBK CIS LAN Season 7",
+   "url": "https://setpos.gg/dust2/long-corner/t13"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 5
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 51
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 58
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 81
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 58
+  },
+  "recipeHash": "1bbd3cb3c9b1e1c98b1896160afa6eba43d3dd0adeec2f20d10482f5b10732eb",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_114",
+  "side": "T",
+  "type": "smoke",
+  "name": "Xbox · T spawn 13",
+  "nameEn": "Xbox · T spawn 13",
+  "pos": {
+   "x": -428.0,
+   "y": -843.0,
+   "z": 95.296288
+  },
+  "ang": {
+   "pitch": -8.381882,
+   "yaw": 86.903564
+  },
+  "dest": {
+   "x": -297.792236328125,
+   "y": 1436.954345703125,
+   "z": -26.75594711303711
+  },
+  "releasePoint": {
+   "x": -427.78485107421875,
+   "y": -839.0693969726562,
+   "z": 127.171875
+  },
+  "destination": "Xbox",
+  "sourcePad": "t13",
+  "source": {
+   "player": "z1Nny",
+   "round": 12,
+   "event": "WINLINE MPKBK CIS LAN Season 7",
+   "url": "https://setpos.gg/dust2/xbox/t13"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 25
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 31
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 56
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 25
+  },
+  "recipeHash": "5e5584fae89f618bee178f6b104e9fbee4772be09cae862a2ec6cdc838eefe79",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_1",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid Doors · T spawn 14",
+  "nameEn": "Mid Doors · T spawn 14",
+  "pos": {
+   "x": -367.0,
+   "y": -808.0,
+   "z": 83.744965
+  },
+  "ang": {
+   "pitch": 0.237579,
+   "yaw": 90.196381
+  },
+  "dest": {
+   "x": -377.0322570800781,
+   "y": 1620.9892578125,
+   "z": -125.45671844482422
+  },
+  "releasePoint": {
+   "x": -367.0,
+   "y": -808.0,
+   "z": 121.890625
+  },
+  "destination": "Mid Doors",
+  "sourcePad": "t14",
+  "source": {
+   "player": "Brandstad",
+   "round": 5,
+   "event": "",
+   "url": "https://setpos.gg/dust2/mid-doors/t14"
+  },
+  "timeline": [
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 37
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 93
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 0
+  },
+  "recipeHash": "e9986adcdd42fe2754af7992ae7a99d698cf40bd972eb279b3ea330cd8d67f89",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_4",
+  "side": "T",
+  "type": "smoke",
+  "name": "Long Corner · T spawn 14",
+  "nameEn": "Long Corner · T spawn 14",
+  "pos": {
+   "x": -367.0,
+   "y": -808.0,
+   "z": 83.744965
+  },
+  "ang": {
+   "pitch": -18.737183,
+   "yaw": 52.174408
+  },
+  "dest": {
+   "x": 1175.32861328125,
+   "y": 1188.176025390625,
+   "z": 2.238410234451294
+  },
+  "releasePoint": {
+   "x": -364.9554443359375,
+   "y": -805.3651123046875,
+   "z": 112.3125
+  },
+  "destination": "Long Corner",
+  "sourcePad": "t14",
+  "source": {
+   "player": "JBa",
+   "round": 20,
+   "event": "Radio Popular Roman Imperium Cup VIII",
+   "url": "https://setpos.gg/dust2/long-corner/t14"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 4
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 109
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 120
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 4
+  },
+  "recipeHash": "6f32d7ebff7a967f8e0760c48b32c212f47b4d9c2d21f68c71f7b1ad8f483a8b",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_76",
+  "side": "T",
+  "type": "smoke",
+  "name": "Xbox · T spawn 14",
+  "nameEn": "Xbox · T spawn 14",
+  "pos": {
+   "x": -367.0,
+   "y": -808.0,
+   "z": 83.744965
+  },
+  "ang": {
+   "pitch": -10.50087,
+   "yaw": 88.581055
+  },
+  "dest": {
+   "x": -301.40997314453125,
+   "y": 1416.6842041015625,
+   "z": -26.871225357055664
+  },
+  "releasePoint": {
+   "x": -367.0,
+   "y": -808.0,
+   "z": 110.921875
+  },
+  "destination": "Xbox",
+  "sourcePad": "t14",
+  "source": {
+   "player": "KSCERATO",
+   "round": 6,
+   "event": "",
+   "url": "https://setpos.gg/dust2/xbox/t14"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 21
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 33
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 33
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 51
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 51
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 21
+  },
+  "recipeHash": "09b71e7feb06669ebaad75d178d4c96b281751e77e54f115e185a9876a51ac4c",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_110",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid Doors · T spawn 15",
+  "nameEn": "Mid Doors · T spawn 15",
+  "pos": {
+   "x": -332.0,
+   "y": -754.0,
+   "z": 78.877106
+  },
+  "ang": {
+   "pitch": -10.260895,
+   "yaw": 91.499969
+  },
+  "dest": {
+   "x": -457.45684814453125,
+   "y": 1650.5018310546875,
+   "z": -124.20391082763672
+  },
+  "releasePoint": {
+   "x": -332.1021728515625,
+   "y": -750.1505126953125,
+   "z": 112.671875
+  },
+  "destination": "Mid Doors",
+  "sourcePad": "t15",
+  "source": {
+   "player": "ayuki",
+   "round": 6,
+   "event": "WINLINE MPKBK CIS LAN Season 7",
+   "url": "https://setpos.gg/dust2/mid-doors/t15"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 5
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 35
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 56
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 96
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 35
+  },
+  "recipeHash": "5432c108e3499210f1daec2c854f6b391aca6e44af712242bdb3b3ac7cbf7b84",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_111",
+  "side": "T",
+  "type": "smoke",
+  "name": "Long Corner · T spawn 15",
+  "nameEn": "Long Corner · T spawn 15",
+  "pos": {
+   "x": -332.0,
+   "y": -754.0,
+   "z": 78.877106
+  },
+  "ang": {
+   "pitch": -19.698822,
+   "yaw": 51.256378
+  },
+  "dest": {
+   "x": 1302.4986572265625,
+   "y": 1146.8603515625,
+   "z": 1.6103588342666626
+  },
+  "releasePoint": {
+   "x": -329.599853515625,
+   "y": -751.0130615234375,
+   "z": 111.0
+  },
+  "destination": "Long Corner",
+  "sourcePad": "t15",
+  "source": {
+   "player": "fakerealityy",
+   "round": 18,
+   "event": "FOX Legacy Season 1",
+   "url": "https://setpos.gg/dust2/long-corner/t15"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 20
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 22
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w"
+    ],
+    "ms": 22
+   },
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "w",
+     "jump"
+    ],
+    "ms": 49
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [
+     "w"
+    ],
+    "ms": 49
+   },
+   {
+    "kind": "movement",
+    "button": "",
+    "keys": [],
+    "ms": 52
+   }
+  ],
+  "technique": "W-jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "move": "forward",
+   "moveMs": 0,
+   "jumpLeadMs": 20
+  },
+  "recipeHash": "af240a8a71d1925dff9941fde487083cc42274b59d0fc836edbad1c1f4984b90",
+  "sourceDifficulty": "simple"
+ },
+ {
+  "id": "pro_dust2_169",
+  "side": "T",
+  "type": "smoke",
+  "name": "Mid Doors · T spawn 3",
+  "nameEn": "Mid Doors · T spawn 3",
+  "pos": {
+   "x": -1076.0,
+   "y": -843.0,
+   "z": 116.789474
+  },
+  "ang": {
+   "pitch": -42.641724,
+   "yaw": 73.56514
+  },
+  "dest": {
+   "x": -354.5721435546875,
+   "y": 1618.150146484375,
+   "z": -125.81993865966797
+  },
+  "releasePoint": {
+   "x": -1076.0,
+   "y": -843.0,
+   "z": 140.6875
+  },
+  "destination": "Mid Doors",
+  "sourcePad": "t3",
+  "source": {
+   "player": "dumau",
+   "round": 6,
+   "event": "ESL Pro League Season 24",
+   "url": "https://setpos.gg/dust2/mid-doors/t3"
+  },
+  "timeline": [
+   {
+    "kind": "jump",
+    "button": "",
+    "keys": [
+     "jump"
+    ],
+    "ms": 0
+   },
+   {
+    "kind": "mouse-release",
+    "button": "left",
+    "keys": [],
+    "ms": 2
+   }
+  ],
+  "technique": "Jumpthrow",
+  "jump": true,
+  "thr": 80,
+  "manualOnly": true,
+  "difficulty": "advanced",
+  "input": {
+   "button": "primary",
+   "crouch": false,
+   "jumpLeadMs": 2
+  },
+  "recipeHash": "6a64f3eeb90f9e76eb7bd0f867a48fa59db23739db030e3ca989a2d4e0b6d870",
+  "sourceDifficulty": "simple"
+ }
+]

@@ -1,0 +1,9 @@
+{
+  "map": "dust2",
+  "title": "Dust II",
+  "version": "2.1.0",
+  "workshopId": "3852238881",
+  "lineups": 60,
+  "spawnPositions": 30,
+  "prefireRoutes": 6
+}
