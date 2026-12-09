@@ -37,4 +37,4 @@ Practise 60 grenade lineups and 6 prefire routes on Dust II. Subscribe on Steam 
 
 ## Авторы и материалы
 
-VSEM PRAC — учебный аддон для Counter-Strike 2. Данные раскидок подготовлены с использованием CS2-annotations (Rene Rebsdorf), маршруты — OpenPrefirePrac (lengran и участники). Условия MIT и уведомления об авторстве включены в [licenses](licenses). Источники дополнительных бросков указаны в данных карты. Игровые кадры сняты в CS2. Для логотипа использован ImageGen, в подготовке сборки участвовал Codex.
+VSEM PRAC — учебный аддон для Counter-Strike 2. Данные раскидок подготовлены с использованием CS2-annotations (Rene Rebsdorf), маршруты — OpenPrefirePrac (lengran и участники). Условия MIT и уведомления об авторстве включены в [licenses](licenses). Источники дополнительных бросков указаны в данных карты. Игровые кадры сняты в CS2.
